@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+# Task 1 - Car Counter
+task1_car_counter/input_video.mp4
+task1_car_counter/output_car_count.mp4
+task1_car_counter/car_count_metrics.txt
+task1_car_counter/*.pt
+task1_car_counter/*.pth
+
+# Task 2 - Audio Transcription
+task2_audio_transcription/input_audio.mp3
+task2_audio_transcription/input_audio.wav
+task2_audio_transcription/transcription_output.txt
+task2_audio_transcription/realtime_recording.wav
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

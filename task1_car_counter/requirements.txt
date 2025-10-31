@@ -1,0 +1,16 @@
+# Car Counter Dependencies
+
+# Core computer vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Object detection
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Video downloading
+yt-dlp>=2023.0.0
+
+# Additional utilities
+pillow>=10.0.0
